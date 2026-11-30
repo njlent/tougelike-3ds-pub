@@ -6,6 +6,14 @@ game's CHANGELOG screen shows these above the notes of the web game it is built 
 Found a bug or have an idea? Tell us on the game's page, [njlent.de/games/tougelike](https://njlent.de/games/tougelike/), which links the
 Discord, or [open an issue](https://github.com/njlent/tougelike-3ds-pub/issues) on GitHub.
 
+## 3DS 00.01.74
+- The pause menu has a new SETS row. Its THIS RUN tab lists your run's tag sets, and the top screen shows what each set does at 2, 4 and 6, which of your modules and parts count toward it, and how many more its next bonus needs, as the pause screen of the web version does.
+- The ALL SETS tab, to the right, lists every set in the game with your count this run, its bonuses and the modules that carry its tag.
+- The set names on the pause screen no longer run off its right edge, and sets without a bonus yet are grey. With a full rack and every set running, the parts list splits into two columns so everything stays on screen.
+
+## 3DS 00.01.73
+- The Retro achievement could never unlock on the 3DS, because it asked for display settings the console doesn't have. It now unlocks after a run with CRT SCANLINES and VERTEX SNAP on from start to end, and the ACHIEVEMENTS page says so.
+
 ## 3DS 00.01.72
 - A long race in heavy traffic could run the game out of memory and stop it with "null" on the bottom screen. The game now keeps fewer car models loaded when memory runs low, so more of the cars around you look alike.
 
