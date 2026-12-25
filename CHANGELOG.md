@@ -6,6 +6,10 @@ game's CHANGELOG screen shows these above the notes of the web game it is built 
 Found a bug or have an idea? Tell us on the game's page, [njlent.de/games/tougelike](https://njlent.de/games/tougelike/), which links the
 Discord, or [open an issue](https://github.com/njlent/tougelike-3ds-pub/issues) on GitHub.
 
+## 3DS 00.01.75
+- Busy late-game runs hold 30 fps far more reliably on an Old 3DS, with no visual changes. In the endgame benchmark at o3DS speed, frame times dropped by about a quarter (39.2 ms to 29.0 ms) and frames hitting 30 fps rose from 39% to 93%.
+- New 3DS runs stay smoother through heavy late-game traffic with extra headroom, running the late-game benchmark at 55 fps (57 steps a second, 13.1 ms average step) on a real console.
+
 ## 3DS 00.01.74
 - The pause menu has a new SETS row. Its THIS RUN tab lists your run's tag sets, and the top screen shows what each set does at 2, 4 and 6, which of your modules and parts count toward it, and how many more its next bonus needs, as the pause screen of the web version does.
 - The ALL SETS tab, to the right, lists every set in the game with your count this run, its bonuses and the modules that carry its tag.
